@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="donate.css">
+    <title>HopeHands Foundation - Donate</title>
+
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-square"></span>
+                HopeHands Foundation
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="home.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="causes.html">Causes</a></li>
+                    <li><a href="donate.html" class="active-link">Donate</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="donate.html" class="btn btn-primary">Donate Now</a>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="page-header">
+            <h1>Make a Difference Today</h1>
+            <p>Your generous donation will help us continue our mission to support communities in need. Choose an amount below or enter a custom amount to make a secure donation.</p>
+        </section>
+
+        <form class="donation-form" action="#" method="POST">
+            
+            <div class="form-section">
+                <h3>Donor Information</h3>
+                <div class="input-group">
+                    <input type="text" name="name" placeholder="Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <input type="text" name="address" placeholder="Address">
+                </div>
+            </div>
+
+            <div class="form-section">
+                <h3>Select Donation Amount</h3>
+                
+                <div class="amount-options">
+                    <button type="button" class="amount-btn">₹500</button>
+                    <button type="button" class="amount-btn">₹1000</button>
+                    <button type="button" class="amount-btn">₹2000</button>
+                    <button type="button" class="amount-btn">Custom</button>
+                </div>
+
+                <div class="action-row">
+                    <div class="select-cause-wrapper">
+                        <select name="cause">
+                            <option value="" disabled selected>Select a Cause</option>
+                            <option value="healthcare">Healthcare for Children</option>
+                            <option value="education">Education for All</option>
+                            <option value="poverty">Poverty Relief</option>
+                            <option value="environment">Environmental Sustainability</option>
+                        </select>
+                    </div>
+
+                    <div class="submit-wrapper">
+                     <button class="btn btn-primary btn-large"><a href="thankyou.html">Donate Securely</button></a>
+                        <p class="security-note">Your donation is safe with us. We use secure payment processing.</p>
+                    </div>
+                </div>
+            </div>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+            <div class="social-icons">
+                <span>🐦</span> <span>📘</span> <span>📸</span>
+            </div>
+            <p class="copyright">© 2024 HopeHands Foundation. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
